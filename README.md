@@ -102,7 +102,7 @@ Example:
 Python / Django Developer  
 
 📧 Email: your-email@example.com  
-🔗 GitHub: https://github.com/yourusername  
+🔗 GitHub: https://github.com/Kushwahaajay0809  
 
 ---
 
