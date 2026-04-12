@@ -101,7 +101,7 @@ Example:
 **Ajay Kushwaha**  
 Python / Django Developer  
 
-📧 Email: your-email@example.com  
+📧 Email: Kushwahaajay2290@gmail.com.com  
 🔗 GitHub: https://github.com/Kushwahaajay0809  
 
 ---
